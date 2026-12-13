@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0A0812;
+  color: #F4EDE0;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(107, 45, 168, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.09) 0%, transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(74, 30, 120, 0.15) 0%, transparent 50%);
+  min-height: 100vh;
+}
+
+.font-castle {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.wood-panel {
+  background: linear-gradient(145deg, rgba(34, 21, 58, 0.88), rgba(21, 14, 36, 0.96));
+  border: 1px solid rgba(212, 175, 55, 0.28);
+}
+
+.book-card {
+  background: linear-gradient(160deg, rgba(37, 23, 62, 0.78) 0%, rgba(20, 13, 33, 0.94) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(243, 213, 120, 0.6);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55), 0 0 18px rgba(212, 175, 55, 0.16);
+}
